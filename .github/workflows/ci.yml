@@ -1,0 +1,14 @@
+name: CI
+on: push
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@1f8e202ffddf94def7f42f6fa3a482e821489f9c # 2026.07.10.1
+      - run: brew install cuis-smalltalk/tap/cuisenv
+      - run: brew audit --strict cuis-smalltalk/tap/cuisenv
+      - run: brew test cuis-smalltalk/tap/cuisenv
