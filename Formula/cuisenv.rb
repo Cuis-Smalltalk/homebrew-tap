@@ -1,8 +1,8 @@
 class Cuisenv < Formula
   desc "Manage your app's Cuis environment"
   homepage "https://github.com/Cuis-Smalltalk/cuisenv"
-  url "https://github.com/Cuis-Smalltalk/cuisenv/archive/refs/tags/v0.0.0.tar.gz"
-  sha256 "6f7227652650c39a5742a4239107af34a244cd6be08af68187001aad57441cf2"
+  url "https://github.com/Cuis-Smalltalk/cuisenv/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "26e1fa4189c4c46b90a5f39edb92cb898f88af8665298b02a4b65cd427019911"
   license "MIT"
 
   def install
@@ -20,5 +20,6 @@ class Cuisenv < Formula
     (testpath/".cuis-version").write "1.0"
 
     assert_match "#{cuis}/CuisImage/Cuis1.0-0001.image", shell_output(bin/"cuis")
+    assert_equal "cuisenv #{version}\n", shell_output("#{bin}/cuisenv --version")
   end
 end
