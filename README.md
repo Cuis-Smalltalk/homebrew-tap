@@ -16,6 +16,8 @@ To change how it is installed:
 2. Change `Formula/cuisenv.rb`.
 3. Open a pull request.
 
+Commits must follow [Conventional Commits](https://www.conventionalcommits.org) to make it easier to infer the next [semantic version](https://semver.org).
+
 ### Testing your formula
 
 With `cuisenv` already installed:
