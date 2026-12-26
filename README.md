@@ -1,6 +1,6 @@
 # Cuis Smalltalk Homebrew Tap
 
-Installs [cuisenv](https://github.com/Cuis-Smalltalk/cuisenv) with [Homebrew](https://brew.sh):
+Installs [cuisenv](https://github.com/Cuis-Smalltalk/cuisenv):
 
 ```sh
 brew install cuis-smalltalk/tap/cuisenv
@@ -13,13 +13,12 @@ To change `cuisenv`, go to [its repository](https://github.com/Cuis-Smalltalk/cu
 To change how it is installed:
 
 1. Fork and clone this repository.
-2. In your clone, change `Formula/cuisenv.rb`.
-3. Test it on your computer, as shown below.
-4. Open a pull request. The installation is tested there too.
+2. Change `Formula/cuisenv.rb`.
+3. Open a pull request.
 
 ### Testing your formula
 
-With `cuisenv` already installed, copy your formula over the one Homebrew uses, install it and test it:
+With `cuisenv` already installed:
 
 ```sh
 cp Formula/cuisenv.rb "$(brew --repository cuis-smalltalk/tap)/Formula/"
