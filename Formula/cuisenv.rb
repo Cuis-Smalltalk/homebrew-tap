@@ -1,8 +1,8 @@
 class Cuisenv < Formula
   desc "Manage your app's Cuis environment"
   homepage "https://github.com/Cuis-Smalltalk/cuisenv"
-  url "https://github.com/Cuis-Smalltalk/cuisenv/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "225c6f762f817f0ac5b5d6496f00e38cbf8c73d6505fdfa8c2113d20d2bea5f5"
+  url "https://github.com/Cuis-Smalltalk/cuisenv/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "c259a27b8a2d5d2134f18fe20159cdeb1bc11a05bf59bbdfcbb20d65a2f511a6"
   license "MIT"
 
   def install
